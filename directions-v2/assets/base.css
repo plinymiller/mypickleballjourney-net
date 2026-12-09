@@ -1,0 +1,28 @@
+@font-face{font-family:"Newsreader";src:url(fonts/Newsreader-latin.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(fonts/Newsreader-italic-latin.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/Inter-latin.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{--green:#1E6A4C;--green-deep:#17543C;--cream:#F2F5E6;--paper:#FAFBF4;--ink:#12202B;--ink-soft:#3B4852;--line:#CBD3BE;--ball:#D5E52A;
+--serif:ui-serif,"New York","Newsreader","Source Serif 4",serif;--sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-size:16px;line-height:1.5;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--paper);color:var(--ink);padding:10px 14px;font-weight:600}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--ball);outline-offset:2px;box-shadow:0 0 0 5px var(--ink)}
+.chev{transition:transform .15s ease}
+.nav-btn[aria-expanded=true] .chev{transform:rotate(180deg)}
+.menu-toggle{display:none;align-items:center;gap:8px;background:none;font:600 15px/1 var(--sans);padding:10px 12px;cursor:pointer}
+.nav-mobile-only{display:none}
+@media (max-width:1023px){
+ .menu-toggle{display:inline-flex}
+ .nav-list{display:none!important}
+ .nav-list.is-open{display:block!important;position:absolute;left:0;right:0;top:100%;z-index:60;max-height:calc(100vh - 120px);overflow-y:auto}
+ .nav-list .dd{position:static!important;box-shadow:none!important}
+ .nav-list .feature{display:none}
+ .nav-mobile-only{display:block}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
