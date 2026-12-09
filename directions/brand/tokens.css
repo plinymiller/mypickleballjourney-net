@@ -1,0 +1,28 @@
+/* My Pickleball Journey (MPJ) tokens. DRAFT v0.1, Dec 7, 2026.
+   MPJ is its own variation inside the PMatch family: warmer and more editorial.
+   Palette: court green primary, PMatch cream and ink, PMatch ball only as a small accent. No other hues.
+   Matches the draft site's :root (site/assets/site.css). Changes vs the site: none to values; names added for shade/tint roles.
+   Fonts: ui-serif (Apple New York) and -apple-system (SF Pro) are system fonts and cannot be self-hosted.
+   Newsreader and Inter (both OFL, bundled in fonts/) are the fallbacks for every other device. */
+@font-face{font-family:"Newsreader";src:url(fonts/Newsreader-latin.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(fonts/Newsreader-italic-latin.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/Inter-latin.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  /* core */
+  --mpj-green:#1E6A4C;       /* court green, primary. Text on cream 5.89:1 */
+  --mpj-cream:#F2F5E6;       /* page background (PMatch cream) */
+  --mpj-ink:#12202B;         /* text (PMatch ink). On cream 14.98:1 */
+  --mpj-ball:#D5E52A;        /* small accent only (PMatch ball). On green 4.68:1. Never text on cream (1.26:1) */
+  /* supporting shades and tints of the core colors, no new hues */
+  --mpj-green-deep:#17543C;  /* hover and raised panels on green. Cream on it 8.01:1 */
+  --mpj-paper:#FAFBF4;       /* raised surface, lighter cream */
+  --mpj-ink-soft:#3B4852;    /* secondary text. On cream 8.49:1 */
+  --mpj-line:#CBD3BE;        /* hairlines and decoration only (1.40:1 on cream, not for essential UI edges) */
+  /* type */
+  --mpj-serif:ui-serif,"New York","Newsreader","Source Serif 4",serif;
+  --mpj-sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif;
+  --mpj-pmatch-name:Outfit,ui-sans-serif,system-ui,sans-serif; /* only for the lowercase "pmatch" name, via the PMatch lockup */
+  --mpj-wordmark-weight:600;
+  /* shape */
+  --mpj-radius:14px;
+}
